@@ -46,18 +46,18 @@ Every model goes through the same steps. The test steps are never used to pick a
 ## Repo structure
 ```
 README.md
-requirements.txt                      Python packages used
+requirements.txt                          Python packages used
 notebooks/
-  AML_Checkpoint.ipynb                checkpoint: cleaning, plots, time split, baseline, first logistic regression, leakage check
-  AML_Logistic_Regression.ipynb       logistic regression, tuned, plus experiments
-  AML_Random_Forest.ipynb             random forest, plus experiments
-  AML_Isolation_Forest.ipynb          isolation forest (method not covered in class), plus experiments
-results/                              result tables (CSV) saved by the notebooks
-  figures/                            plots saved by the notebooks
+  AML_Checkpoint_Elliptic.ipynb           checkpoint: cleaning, plots, time split, baseline, first logistic regression, leakage check
+  AML_Isolation_Forest_Elliptic.ipynb     isolation forest (method not covered in class), plus experiments
+  AML_Logistic_Regression_Elliptic.ipynb  logistic regression, tuned, plus experiments
+  AML_Random_Forest_Elliptic.ipynb        random forest, plus experiments
+results/                                  result tables (CSV) saved by the notebooks
+  figures/                                plots saved by the notebooks
 reports/
-  01_AML_Project_Proposal.docx
-  02_AML_Project_Checkpoint_Feedback_Response.docx
-  03_AML_Final_Presentation.pptx      slides (PDF version alongside)
+  AML_Final_Presentation.pptx             slides
+  AML_Project_Checkpoint_Feedback_Response.docx
+  AML_Project_Proposal.docx
 ```
 
 ## How to run
