@@ -1,0 +1,3 @@
+model,precision,recall,F1,PR-AUC,accuracy
+Baseline (always licit),0.0,0.0,0.0,0.065,0.935
+Isolation forest,0.063,0.964,0.118,0.036,0.063

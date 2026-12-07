@@ -1,0 +1,5 @@
+model,steps,precision,recall,F1,PR-AUC,accuracy
+labelled rows only,35-42,0.088,0.957,0.161,0.049,0.089
+labelled rows only,43-49,0.025,1.0,0.049,0.021,0.025
+with unknown rows,35-42,0.091,0.993,0.167,0.05,0.091
+with unknown rows,43-49,0.025,1.0,0.049,0.021,0.025

@@ -1,0 +1,2 @@
+model,precision,recall,F1,PR-AUC,accuracy,setting,cutoff
+Logistic regression,0.696,0.905,0.787,0.693,0.917,{'C': 10},0.9484

@@ -1,0 +1,5 @@
+model,steps,precision,recall,F1,PR-AUC,accuracy
+all 165 features,35-42,0.088,0.957,0.161,0.049,0.089
+all 165 features,43-49,0.025,1.0,0.049,0.021,0.025
+local 93 only,35-42,0.055,0.574,0.1,0.054,0.054
+local 93 only,43-49,0.025,1.0,0.049,0.02,0.026

@@ -1,0 +1,5 @@
+model,steps,precision,recall,F1,PR-AUC,accuracy
+trained once,35-42,0.897,0.863,0.88,0.917,0.978
+trained once,43-49,0.025,0.018,0.021,0.046,0.958
+retrained every step,35-42,0.976,0.857,0.913,0.934,0.985
+retrained every step,43-49,0.833,0.178,0.293,0.573,0.978
