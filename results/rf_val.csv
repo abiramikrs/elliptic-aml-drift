@@ -1,2 +1,2 @@
-model,precision,recall,F1,PR-AUC,accuracy,setting,cutoff
-Random forest,0.971,0.97,0.97,0.989,0.99,"{'n_estimators': 100, 'max_depth': 20, 'min_samples_leaf': 1}",0.4521
+model,precision,recall,F1,PR-AUC,ROC-AUC,accuracy,setting,cutoff
+Random forest,0.971,0.97,0.97,0.989,0.997,0.99,"{'n_estimators': 100, 'max_depth': 20, 'min_samples_leaf': 1}",0.4521
